@@ -24,7 +24,8 @@ function LoginPage() {
       
 
     // insert code here to create handleLogin function and include console.log
-    const handleLogin = async () => {
+    const handleLogin = async (e) => {
+        e.preventDefault();
         try {
             //first task
             const response = await fetch(`${urlConfig.backendUrl}/api/auth/login`, {
