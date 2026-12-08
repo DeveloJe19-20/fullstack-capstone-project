@@ -12,7 +12,7 @@ import Navbar from './components/Navbar/Navbar';
 
 
 function App() {
-  const navigate = useNavigate();
+
 
   return (
     <>
